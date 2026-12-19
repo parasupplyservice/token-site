@@ -1,0 +1,16 @@
+{
+  "name": "G20",
+  "symbol": "G20",
+  "description": "To control the world",
+  "image": "https://parasupplyservice.github.io/token-site/t/EBGLSGQ42AfBjGzzLCQY4tueh7uuu7XCZy8zJaP2PKou/logo.png",
+  "external_url": "https://parasupplyservice.github.io/token-site/t/EBGLSGQ42AfBjGzzLCQY4tueh7uuu7XCZy8zJaP2PKou/",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://parasupplyservice.github.io/token-site/t/EBGLSGQ42AfBjGzzLCQY4tueh7uuu7XCZy8zJaP2PKou/logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
