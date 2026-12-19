@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -152,20 +152,20 @@
     </div>
     <h1 id="tokenName">Loading...</h1>
     <div class="ticker" id="tokenTicker">---</div>
-    <p class="tagline" id="tagline">Chargement...</p>
+    <p class="tagline" id="tagline">Loading...</p>
     <div class="links">
       <a class="btn btn-primary" id="buyBtn" href="#" target="_blank" rel="noopener">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3 13h2v-2H3v2zm0 4h2v-2H3v2zm0-8h2V7H3v2zm4 4h14v-2H7v2zm0 4h14v-2H7v2zM7 7v2h14V7H7z"/></svg>
-        Acheter sur Pump.Fun
+        Swap on Jupiter
       </a>
       <a class="btn btn-secondary" id="explorerBtn" href="#" target="_blank" rel="noopener">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.32 9.32 1.42 1.42L19 6.41V10h2V3h-7z"/></svg>
         Explorer
       </a>
     </div>
-    <span class="dev-badge">🚧 Site en développement</span>
+    <span class="dev-badge">🚧 Site under development</span>
     <div class="mint-address">
-      Mint : <a id="mintLink" href="#" target="_blank" rel="noopener" id="mintAddress">---</a>
+      Mint: <a id="mintLink" href="#" target="_blank" rel="noopener">---</a>
     </div>
   </div>
   <script>
@@ -174,7 +174,8 @@
       name: 'MonToken',
       symbol: 'MNT',
       mintAddress: 'So11111111111111111111111111111111111111112',
-      tagline: 'Le token qui va changer ta vie sur Solana. FOMO ready.',
+      tagline: 'An SPL token on Solana.',
+      logo: '', // URL du logo ; vide = logo généré
       // Couleurs du thème
       color1: '#6366f1',
       color2: '#8b5cf6',
@@ -229,10 +230,10 @@
     document.getElementById('tokenName').textContent = CONFIG.name;
     document.getElementById('tokenTicker').textContent = CONFIG.symbol;
     document.getElementById('tagline').textContent = CONFIG.tagline;
-    document.getElementById('logo').src = generateSVG(CONFIG.name, CONFIG.symbol);
+    document.getElementById('logo').src = CONFIG.logo || generateSVG(CONFIG.name, CONFIG.symbol);
 
     const short = CONFIG.mintAddress.slice(0, 4) + '...' + CONFIG.mintAddress.slice(-4);
-    document.getElementById('buyBtn').href = 'https://pump.fun/' + CONFIG.mintAddress;
+    document.getElementById('buyBtn').href = 'https://jup.ag/swap/SOL-' + CONFIG.mintAddress;
     document.getElementById('explorerBtn').href = 'https://solscan.io/token/' + CONFIG.mintAddress;
     document.getElementById('mintLink').href = 'https://solscan.io/account/' + CONFIG.mintAddress;
     document.getElementById('mintLink').textContent = short;
